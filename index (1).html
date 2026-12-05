@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b2b">
+<title>رحلة المئة كتاب | 208 يومًا</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e30;--panel2:#18273c;--line:#2a3b52;--text:#f2f5f9;--muted:#9aabc0;--gold:#e4b96b;--mint:#71c9ae;--blue:#80aee8;--rose:#e69a9a;--purple:#b7a0eb;--orange:#e5a66e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b3048 0%,transparent 42%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.7}
+.wrap{max-width:1180px;margin:auto;padding:26px 18px 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#f0d49c,#b98543);display:grid;place-items:center;color:#172033;font-size:25px;box-shadow:0 8px 24px #0005}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:1px}.brand h1{font-size:20px;margin:0}.header-actions{display:flex;gap:8px;flex-wrap:wrap}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:11px;padding:9px 14px;background:var(--panel2);color:var(--text);transition:.2s}button:hover{transform:translateY(-1px);border-color:var(--gold)}button.primary{background:var(--gold);color:#182033;border-color:var(--gold);font-weight:bold}button.danger{color:#f0aaaa}
+.hero{padding:30px;border:1px solid #34445a;border-radius:22px;background:linear-gradient(120deg,#1b2b40,#121d2d 70%);position:relative;overflow:hidden}
+.hero:after{content:"100";position:absolute;left:28px;top:-55px;font-size:190px;font-weight:900;color:#ffffff08;pointer-events:none}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;position:relative;z-index:1}.hero h2{font-size:clamp(24px,4vw,38px);line-height:1.3;margin:5px 0 8px}.hero p{margin:0;color:var(--muted);max-width:650px}
+.pill{border:1px solid #58657a;border-radius:30px;padding:7px 13px;color:var(--gold);white-space:nowrap;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px}.stat small{color:var(--muted);display:block}.stat strong{font-size:29px;display:block;line-height:1.4;margin-top:4px}.stat em{font-size:12px;color:var(--muted);font-style:normal}
+.progress-panel,.section-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;margin:18px 0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.row h3{margin:0;font-size:17px}.muted{color:var(--muted);font-size:13px}
+.track{height:12px;background:#26364b;border-radius:30px;overflow:hidden;margin:13px 0 7px}.fill{height:100%;width:0;background:linear-gradient(90deg,var(--mint),#b5dfbd);border-radius:30px;transition:width .35s}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.category{background:linear-gradient(145deg,#17263a,#121e30);border:1px solid var(--line);border-radius:17px;padding:18px;min-width:0}
+.cat-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.cat-icon{font-size:24px}.cat-name{font-size:16px;font-weight:bold;margin:0}.cat-count{font-size:13px;color:var(--gold);white-space:nowrap}.category .track{height:8px;margin:12px 0}
+.cat-foot{display:flex;justify-content:space-between;align-items:center;gap:8px}.cat-foot small{color:var(--muted)}
+.cat-actions{display:flex;gap:7px}.cat-actions button{padding:5px 11px;min-width:34px;font-size:18px}
+.subcats{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.subtag{font-size:11px;color:#c6d3e2;background:#23344a;border:1px solid #354a63;border-radius:30px;padding:3px 9px}
+.log{display:flex;flex-direction:column;gap:8px}.log-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border-radius:11px;background:#19283b;border:1px solid #2b3d54}.log-item small{color:var(--muted)}.empty{padding:20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}
+.settings{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:12px;color:var(--muted)}input,select{background:#0d1726;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px;font:inherit;min-width:150px}
+.modal-back{position:fixed;inset:0;background:#030812c9;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;width:min(460px,100%);box-shadow:0 25px 70px #0009}.modal h3{margin-top:0}.modal .field{margin:12px 0}.modal input,.modal select{width:100%}.modal-actions{display:flex;gap:8px;justify-content:flex-start;margin-top:18px}
+.postit{background:linear-gradient(145deg,#f5df9c,#e9c875);color:#283044;border-radius:13px;padding:16px;box-shadow:0 8px 22px #0003;transform:rotate(-.4deg);min-height:145px;position:relative}
+.postit:nth-child(even){background:linear-gradient(145deg,#c8eadc,#a9d9c7);transform:rotate(.4deg)}
+.postit:nth-child(3n){background:linear-gradient(145deg,#d9d0f2,#c0b4e6)}
+.postit .note-date{font-size:11px;opacity:.75;font-weight:bold}.postit strong{display:block;margin:7px 0 3px}.postit p{margin:0 0 8px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.postit button{background:#ffffff55;color:#263044;border-color:#26304444;padding:3px 9px;font-size:12px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 0 0}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.hero{padding:22px}.hero-top{display:block}.pill{display:inline-block;margin-top:15px}header{align-items:flex-start}.brand h1{font-size:17px}}
+@media(max-width:400px){.wrap{padding:16px 12px 40px}.stat{padding:13px}.stat strong{font-size:25px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div class="brand"><div class="mark">✦</div><div><div class="eyebrow">مشروع ثقافي شخصي</div><h1>رحلة المئة كتاب</h1></div></div>
+ <div class="header-actions"><button id="exportBtn">تصدير التقدم</button><button id="resetBtn" class="danger">إعادة ضبط</button></div>
+</header>
+
+<section class="hero">
+ <div class="hero-top"><div><div class="eyebrow">208 يومًا من المعرفة والاكتشاف</div><h2>كل كتاب نافذة،<br>وكل صفحة خطوة.</h2><p>مشروعك لقراءة 100 كتاب عبر سبعة عوالم معرفية. سجّل إنجازاتك، راقب إيقاعك، واستمتع بالرحلة دون أن يتحول الشغف إلى سباق.</p></div><div class="pill">✧ اقرأ بعمق، لا بسرعة فقط</div></div>
+</section>
+
+<section class="stats">
+ <div class="stat"><small>الكتب المنجزة</small><strong id="doneStat">0</strong><em>من أصل 100 كتاب</em></div>
+ <div class="stat"><small>الكتب المتبقية</small><strong id="leftStat">100</strong><em>حتى اكتمال التحدي</em></div>
+ <div class="stat"><small>اليوم الحالي</small><strong id="dayStat">1 / 208</strong><em id="dateStat">من تاريخ الانطلاق</em></div>
+ <div class="stat"><small>الأيام المتبقية</small><strong id="daysLeftStat">208</strong><em>بحسب تاريخ البداية</em></div>
+</section>
+
+<section class="progress-panel">
+ <div class="row"><h3>المسافة التي قطعتها</h3><strong id="percentText">0%</strong></div>
+ <div class="track"><div class="fill" id="overallFill"></div></div>
+ <div class="row muted"><span id="progressCaption">لم تبدأ الرحلة بعد؛ كتابك الأول ينتظرك.</span><span id="paceText">—</span></div>
+</section>
+
+<section class="section-panel">
+ <div class="row" style="margin-bottom:15px"><div><h3>خريطة التصنيفات السبعة</h3><div class="muted">اضغط (+) عند إنهاء كتاب، أو سجّل عنوانه من زر «إضافة كتاب».</div></div><button class="primary" id="addBookBtn">＋ إضافة كتاب</button></div>
+ <div class="grid" id="categories"></div>
+</section>
+
+<section class="section-panel">
+ <div class="row" style="margin-bottom:14px"><div><h3>سجل قراءاتك</h3><div class="muted">كل إنجاز تسجّله يظهر هنا ويمكن التراجع عنه.</div></div><span class="muted" id="logCount">0 إنجازات</span></div>
+ <div class="log" id="log"><div class="empty">لم تسجّل أي كتاب بعد. البداية الصغيرة تصنع رحلة كبيرة.</div></div>
+</section>
+
+<section class="section-panel" id="postitSection">
+ <div class="row" style="margin-bottom:14px"><div><h3>📌 دفتر الـ Post-it</h3><div class="muted">دوّن تاريخ اليوم، أين وصلت في قراءتك، وما الذي ينتظرك بعد ذلك.</div></div><span class="muted" id="noteCount">0 ملاحظات</span></div>
+ <div class="settings" style="align-items:stretch;margin-bottom:14px">
+  <div class="field"><label for="noteDate">التاريخ</label><input type="date" id="noteDate"></div>
+  <div class="field" style="flex:1;min-width:190px"><label for="noteWhere">أين وصلت؟</label><input id="noteWhere" placeholder="مثلاً: الصفحة 85 من كتاب..."></div>
+  <div class="field" style="flex:1;min-width:190px"><label for="noteNext">ما الذي أمامك؟</label><input id="noteNext" placeholder="مثلاً: قراءة الفصل الثالث..."></div>
+ </div>
+ <div class="row" style="justify-content:flex-start;margin-bottom:18px"><button class="primary" id="addNoteBtn">＋ حفظ الملاحظة</button><span class="muted">ستبقى ملاحظاتك محفوظة على هذا المتصفح.</span></div>
+ <div id="notesList" class="grid"></div>
+</section>
+
+<section class="section-panel">
+ <h3 style="margin-top:0">إعدادات الرحلة</h3><div class="muted" style="margin-bottom:14px">يمكنك تغيير تاريخ البداية. يُحفظ التقدم تلقائيًا على هذا الجهاز والمتصفح.</div>
+ <div class="settings">
+  <div class="field"><label for="startDate">تاريخ بداية التحدي</label><input type="date" id="startDate"></div>
+  <div class="field"><label for="duration">مدة التحدي بالأيام</label><input type="number" id="duration" min="1" max="1000" value="208"></div>
+  <button id="saveSettings" class="primary">حفظ الإعدادات</button>
+ </div>
+</section>
+<footer>صُمّم ليكون رفيقك في رحلة المعرفة — بياناتك محفوظة محليًا في متصفحك.</footer>
+</div>
+
+<div class="modal-back" id="modalBack">
+ <div class="modal">
+  <h3>إضافة كتاب إلى سجل الإنجاز</h3>
+  <div class="field"><label for="bookTitle">عنوان الكتاب (اختياري)</label><input id="bookTitle" placeholder="اكتب عنوان الكتاب"></div>
+  <div class="field"><label for="bookCategory">التصنيف</label><select id="bookCategory"></select></div>
+  <div class="field" id="novelField" style="display:none"><label for="novelType">نوع الرواية</label><select id="novelType"><option>رواية عربية</option><option>رواية مغربية</option><option>رواية مترجمة</option></select></div>
+  <div class="modal-actions"><button class="primary" id="confirmAdd">تسجيل الإتمام</button><button id="cancelAdd">إلغاء</button></div>
+ </div>
+</div>
+
+<script>
+const categories=[
+ {id:'lit',name:'الأدب والروايات',target:15,icon:'📚',color:'#80aee8',subs:['عربية: 6','مغربية: 5','مترجمة: 4']},
+ {id:'thought',name:'الفلسفة والفكر والدين',target:17,icon:'🧠',color:'#b7a0eb'},
+ {id:'history',name:'التاريخ والحضارات',target:12,icon:'🏛️',color:'#e4b96b'},
+ {id:'psy',name:'علم النفس والاجتماع',target:12,icon:'🪞',color:'#71c9ae'},
+ {id:'law',name:'القانون والسياسة',target:12,icon:'⚖️',color:'#e69a9a'},
+ {id:'science',name:'العلوم والاقتصاد',target:18,icon:'🔬',color:'#e5a66e'},
+ {id:'bio',name:'السير الذاتية والفنون والنقد',target:14,icon:'🎨',color:'#9ab6c9'}
+];
+const key='reading100Challenge_v1';
+const todayISO=()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+let state=JSON.parse(localStorage.getItem(key)||'null')||{start:todayISO(),duration:208,entries:[],notes:[]};
+if(!Array.isArray(state.notes)) state.notes=[];
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem(key,JSON.stringify(state));render()}
+const EDIT_CODE='5632';
+function authorizeEdit(){const entered=prompt('لتأكيد التعديل، أدخل رمز التأكيد:');if(entered===null)return false;if(entered!==EDIT_CODE){alert('رمز التأكيد غير صحيح. لم يتم إجراء أي تعديل.');return false}return true}
+function count(id){return state.entries.filter(e=>e.cat===id).length}
+function total(){return state.entries.length}
+function dateAtNoon(s){return new Date(s+'T12:00:00')}
+function dayInfo(){
+ const start=dateAtNoon(state.start),now=dateAtNoon(todayISO());
+ const elapsed=Math.floor((now-start)/86400000);
+ const current=Math.min(state.duration,Math.max(1,elapsed+1));
+ const remaining=Math.max(0,state.duration-current);
+ return {elapsed,current,remaining,finished:elapsed>=state.duration};
+}
+function render(){
+ const n=total(),left=Math.max(0,100-n),pct=Math.min(100,n);
+ const d=dayInfo();
+ $('doneStat').textContent=n;$('leftStat').textContent=left;
+ $('dayStat').textContent=`${d.current} / ${state.duration}`;
+ $('daysLeftStat').textContent=d.remaining;
+ $('dateStat').textContent=`البداية: ${state.start}`;
+ $('percentText').textContent=pct+'%';$('overallFill').style.width=pct+'%';
+ $('progressCaption').textContent=n===0?'لم تبدأ الرحلة بعد؛ كتابك الأول ينتظرك.':`أنهيت ${n} كتابًا. ${left?`بقي ${left} كتابًا لتكمل التحدي.`:'أكملت المئة! تستحق الاحتفاء.'}`;
+ const required=d.remaining>0?((left/d.remaining)*1).toFixed(2):'—';
+ $('paceText').textContent=left?`المعدل المطلوب: ${required} كتاب/يوم`:'اكتمل التحدي';
+ $('categories').innerHTML=categories.map(c=>{
+  const v=count(c.id),p=Math.min(100,v/c.target*100);
+  return `<article class="category"><div class="cat-head"><div><div class="cat-icon">${c.icon}</div><p class="cat-name">${c.name}</p></div><div class="cat-count">${v} / ${c.target}</div></div><div class="track"><div class="fill" style="width:${p}%;background:${c.color}"></div></div><div class="cat-foot"><small>${Math.max(0,c.target-v)} متبقية · ${p.toFixed(0)}%</small><div class="cat-actions"><button aria-label="تراجع" title="تراجع عن آخر كتاب في هذا التصنيف" data-minus="${c.id}">−</button><button aria-label="إضافة كتاب" title="إضافة كتاب" data-plus="${c.id}">＋</button></div></div>${c.subs?`<div class="subcats">${c.subs.map(s=>`<span class="subtag">${s}</span>`).join('')}</div>`:''}</article>`
+ }).join('');
+ $('logCount').textContent=`${n} إنجاز`;
+ $('log').innerHTML=state.entries.length?state.entries.slice().reverse().map(e=>`<div class="log-item"><div><strong>${escapeHtml(e.title||categories.find(c=>c.id===e.cat).name)}</strong><br><small>${categories.find(c=>c.id===e.cat).name}${e.sub?' · '+escapeHtml(e.sub):''} · ${e.date}</small></div><button class="danger" data-remove="${e.id}" title="حذف هذا السجل">حذف</button></div>`).join(''):'<div class="empty">لم تسجّل أي كتاب بعد. البداية الصغيرة تصنع رحلة كبيرة.</div>';
+ $('startDate').value=state.start;$('duration').value=state.duration;
+ $('noteCount').textContent=`${state.notes.length} ملاحظات`;
+ $('notesList').innerHTML=state.notes.length?state.notes.slice().reverse().map(note=>`<article class="postit"><div class="note-date">${escapeHtml(note.date)}</div><strong>أين وصلت؟</strong><p>${escapeHtml(note.where||'لم يُحدد')}</p><strong>ما الذي أمامك؟</strong><p>${escapeHtml(note.next||'لم يُحدد')}</p><button data-note-remove="${note.id}">حذف الملاحظة</button></article>`).join(''):'<div class="empty" style="grid-column:1/-1">لا توجد ملاحظات بعد. استخدم هذه المساحة لتترك لنفسك إشارة صغيرة عند كل جلسة قراءة.</div>';
+ document.querySelectorAll('[data-note-remove]').forEach(b=>b.onclick=()=>{if(!authorizeEdit())return;state.notes=state.notes.filter(note=>note.id!==b.dataset.noteRemove);save()});
+ document.querySelectorAll('[data-plus]').forEach(b=>b.onclick=()=>openModal(b.dataset.plus));
+ document.querySelectorAll('[data-minus]').forEach(b=>b.onclick=()=>{if(!authorizeEdit())return;const i=state.entries.map(e=>e.cat).lastIndexOf(b.dataset.minus);if(i>=0){state.entries.splice(i,1);save()}});
+ document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(!authorizeEdit())return;state.entries=state.entries.filter(e=>e.id!==b.dataset.remove);save()});
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function openModal(cat='lit'){
+ $('bookCategory').innerHTML=categories.map(c=>`<option value="${c.id}" ${c.id===cat?'selected':''}>${c.name}</option>`).join('');
+ $('bookTitle').value='';updateNovel();$('modalBack').style.display='flex';$('bookTitle').focus()
+}
+function updateNovel(){$('novelField').style.display=$('bookCategory').value==='lit'?'flex':'none'}
+$('bookCategory').onchange=updateNovel;
+$('addBookBtn').onclick=()=>openModal();
+$('cancelAdd').onclick=()=>$('modalBack').style.display='none';
+$('modalBack').onclick=e=>{if(e.target===$('modalBack'))$('modalBack').style.display='none'};
+$('confirmAdd').onclick=()=>{
+ if(!authorizeEdit())return;
+ if(total()>=100){alert('لقد أكملت 100 كتاب! يمكنك إعادة ضبط التحدي لبدء رحلة جديدة.');return}
+ const cat=$('bookCategory').value,sub=cat==='lit'?$('novelType').value:'';
+ state.entries.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),cat,title:$('bookTitle').value.trim(),sub,date:todayISO()});
+ $('modalBack').style.display='none';save();
+};
+$('noteDate').value=todayISO();
+$('addNoteBtn').onclick=()=>{
+ if(!authorizeEdit())return;
+ const date=$('noteDate').value,where=$('noteWhere').value.trim(),next=$('noteNext').value.trim();
+ if(!date||(!where&&!next)){alert('أدخل التاريخ واكتب أين وصلت أو ما الذي أمامك على الأقل.');return}
+ state.notes.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),date,where,next});
+ $('noteWhere').value='';$('noteNext').value='';$('noteDate').value=todayISO();save();
+};
+$('saveSettings').onclick=()=>{
+ if(!authorizeEdit())return;
+ const s=$('startDate').value,d=Number($('duration').value);
+ if(!s||!Number.isInteger(d)||d<1||d>1000){alert('يرجى إدخال تاريخ ومدة صحيحة (من يوم إلى 1000 يوم).');return}
+ state.start=s;state.duration=d;save()
+};
+$('resetBtn').onclick=()=>{if(!authorizeEdit())return;if(confirm('هل تريد حذف كل الكتب المسجلة وإعادة ضبط التحدي؟ لا يمكن التراجع عن ذلك.')){state={start:todayISO(),duration:208,entries:[],notes:[]};save()}};
+$('exportBtn').onclick=()=>{
+ const data={project:'رحلة المئة كتاب',start:state.start,duration:state.duration,completed:total(),entries:state.entries,notes:state.notes};
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='reading-100-progress.json';a.click();URL.revokeObjectURL(a.href)
+};
+render();
+</script>
+</body>
+</html>
